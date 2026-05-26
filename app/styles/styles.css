@@ -1,0 +1,76 @@
+
+
+.stApp {
+    background-color: #18392B;
+    font-family: "Inter", sans-serif;
+    color: aliceblue;
+}
+
+/* Headers */
+h1,h2,h3 {
+    font-weight: 600;
+    color: #007acc;
+    text-align: Left;
+    letter-spacing: -0.5px;
+}
+
+h1{
+    font-size: 2.2rem;
+}
+
+h2{
+    font-size: 1.6rem;
+}
+
+/* Metrics */
+
+div[data-testid="stMetric"]{
+    background: transparent;
+    padding: 1.2rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+}
+
+[data-testid="stMetricValue"] {
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 600;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* Label */
+
+.stTextInput label, .stNumberInput label, .stTextArea label {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+/* Button*/
+
+.stButton>button {
+    background-color: #6366f1;
+    color: white;
+    border-radius: 10px;
+    padding: 0.6rem 1.4rem;
+    border: none;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.stButton>button:hover {
+    background-color: #4f46e5;
+}
+
+/* Sidebar */ 
+section[data-testid="stSidebar"] {
+    background-color: #5e5858;
+}
+
+section[data-testid="stSidebar"] h1 {
+    color: #e4eaf7;
+}

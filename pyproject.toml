@@ -1,0 +1,15 @@
+[project]
+name = "pool-facility-management"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "dotenv>=0.9.9",
+    "pandas>=3.0.3",
+    "streamlit-autorefresh>=1.0.1",
+    "streamlit[auth]>=1.57.0",
+    "supabase>=2.30.0",
+]
+
+
